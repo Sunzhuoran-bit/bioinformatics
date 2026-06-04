@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+_report_render/
+_word_render/
+NW_affine_submission/
